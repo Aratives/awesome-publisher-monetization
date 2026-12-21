@@ -20,6 +20,7 @@ A curated list of tools, standards, and resources for web publisher monetization
 
 ## Reference data & benchmarks
 
+- [B2B Sponsorship Prices](https://b2binfluencer.marketing/research/sponsorship-prices/) — compare published newsletter ad rates per placement and per 1,000 subscribers, with links to publisher price lists.
 - [Coalition for Better Ads](https://www.betterads.org/) — ad experience standards (incl. the 30% mobile density rule).
 - [eyeo Ad Blocking Report](https://eyeo.com/) — adblock usage research.
 
